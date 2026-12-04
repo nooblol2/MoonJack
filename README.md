@@ -1,7 +1,7 @@
 # MoonJack
 **Hijack the runtime. Deny the reverse-engineer. MoonJack.**
 
-`Lua 5.1` | `Luau Supported` | `Closed Source` | [Join Euphoria Discord]([https://discord.gg/f7YbMYJdAJ])  
+`Lua 5.1` | `Luau Supported` | `Closed Source` | [Join Euphoria Discord](https://discord.gg/f7YbMYJdAJ)  
 Developed by **Team Entropy**
 
 ---
@@ -52,7 +52,7 @@ return ((function(...) local _sjyXT = {["_ffLnc"] = {}, ["_gMTW"] = nil, ["_riuH
 
 MoonJack is **closed-source**. You can access the obfuscation service through the **Euphoria** Discord server:
 
-- **Euphoria Discord**: https://discord.gg
+- **Euphoria Discord**: https://discord.gg/f7YbMYJdAJ
 
 *(Note: This repository serves solely as public documentation and terms of service.)*
 
