@@ -1,7 +1,7 @@
 # MoonJack
 **Hijack the runtime. Deny the reverse-engineer. MoonJack.**
 
-`Lua 5.1` | `Luau Supported` | `Closed Source` | [Join Euphoria Discord](https://discord.gg)  
+`Lua 5.1` | `Luau Supported` | `Closed Source` | [Join Euphoria Discord]([https://discord.gg](https://discord.gg/f7YbMYJdAJ))  
 Developed by **Team Entropy**
 
 ---
