@@ -1,54 +1,53 @@
 # MoonJack
 **Hijack the runtime. Deny the reverse-engineer. MoonJack.**
 
-`Lua 5.1` | `Luau Supported` | `Closed Source` | [Join Official Discord](https://discord.gg)  
+`Lua 5.1` | `Luau Supported` | `Closed Source` | [Join Euphoria Discord](https://discord.gg/f7YbMYJdAJ)  
 Developed by **Team Entropy**
 
 ---
 
 ## 🛡️ About Team Entropy
 
-### Mission
-> **To stand as the ultimate shield for all creators through uncompromising technology.**
-
-We formed Team Entropy to put an end to the reality where existing obfuscators are repeatedly cracked and bypassed. Our mission is to protect our own code—and the intellectual property poured into scripts by creators worldwide—from any form of reverse engineering or theft.
-
-### Vision
-> **Rendering code analysis obsolete through unpredictable entropy.**
-
-We strive to build a world where every developer—except crackers—can focus purely on creation without fearing code leaks or malicious exploitation.
+### Mission & Vision
+- **Mission**: **To stand as the ultimate shield for all creators through uncompromising technology.** Built to end the cycle of existing obfuscators being repeatedly cracked and protect intellectual property from reverse engineering.
+- **Vision**: **Rendering code analysis obsolete through unpredictable entropy.** Enabling developers to focus purely on creation without fear of code leaks.
 
 ### Core Values
-1. **Unbeatable Against Analysis** – Neutralizes static and automated deobfuscation by shifting code structures on every single build.
-2. **Zero Compromise** – Stacks genuine engineering like cryptographic rigor and custom virtualization.
-3. **Shield for Creators, Wall for Crackers** – An impenetrable shield for legitimate developers with zero tolerance toward misuse.
+1. **Unbeatable Against Analysis**: Neutralizes static and automated deobfuscation by eliminating static templates and shifting code structures on every build.
+2. **Zero Compromise**: Built with cryptographic rigor, domain separation, and custom virtualization.
+3. **Shield for Creators, Wall for Crackers**: Impenetrable protection for legitimate code with zero tolerance for malicious use.
 
 ---
 
 ## ⚡ About MoonJack
 
-**MoonJack** is a next-generation **Lua 5.1 / Luau** obfuscation engine developed by **Team Entropy**, combining per-build structural polymorphism with multi-layered defense.
+**MoonJack** is a next-generation **Lua 5.1 / Luau** obfuscation engine by **Team Entropy**, turning scripts into an impenetrable black box.
 
 ### Key Features
-- **Multi-Dialect Support (Lua 5.1 & Luau)** – Native support with zero external runtime dependencies.
-- **Zero Hardcoded Keys** – Keys are injected externally at runtime under a strict zero-trust model.
-- **Polymorphic Code Generation** – Mutates control flow, AST shapes, and decoder structures on every run.
-- **Multi-Family String Encryption** – Dynamically selects from multiple distinct cipher families per build.
-- **Custom Bytecode & Virtual Machine** – Executes on a modular virtual machine to resist analysis.
-- **Multi-Layered Anti-Tamper** – Interleaves cross-chained integrity checks with immediate randomized fault responses.
+- **Multi-Dialect Support**: Native parsing for standard Lua 5.1 and Roblox Luau with self-contained output.
+- **Zero Hardcoded Keys**: No master or encryption keys are embedded; keys are injected externally via a zero-trust model.
+- **Polymorphic Code Generation**: Mutates control flow, AST shapes, and decoder structures on every run to defeat pattern matching.
+- **Multi-Family String Encryption**: Dynamically selects distinct cipher families per build.
+- **Custom Bytecode & VM**: Compiles source code into a compact custom bytecode format running on a modular VM.
+- **Multi-Layered Anti-Tamper**: Cross-chained integrity checks trigger randomized fault responses upon tampering.
 
 ---
 
-## 🚀 Usage
+## 🚀 Usage & Access
 
-MoonJack's core engine is **closed-source**. You can access the obfuscation service through our official Discord server:
-- **Official Discord**: https://discord.gg
+MoonJack is **closed-source**. Access the obfuscation service through the **Euphoria** Discord server:
+- **Euphoria Discord**: https://discord.gg/f7YbMYJdAJ
 
-*(Note: This repository serves solely as public documentation and terms of service).*
+*(Note: This repository serves solely as public documentation and terms of service.)*
 
 ---
 
 ## 📜 Terms of Use & License
 
-**Copyright (c) 2026 Team Entropy. All Rights Reserved.**  
-You are granted a limited right to use MoonJack solely for Lua/Luau code that you own or have authorization to modify. Reverse-engineering, decompiling, or using the tool for malware/exploits is strictly prohibited.
+**Copyright (c) 2026 Team Entropy. All Rights Reserved.**
+
+1. **Grant of Use**: Limited, non-exclusive right to obfuscate Lua / Luau source code that you own or have authorization to modify.
+2. **Restrictions**: Do NOT reverse-engineer, decompile, or attempt to extract MoonJack's source code, algorithms, or VM.
+3. **Acceptable Use**: Do not obfuscate malware, exploits, or malicious scripts (results in an immediate ban).
+4. **Disclaimer**: Provided "AS IS" without warranty of any kind. 
+*(Full details and license text can be found in the referenced repository documentation).*
