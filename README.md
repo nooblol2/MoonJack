@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.png" alt="MoonJack" width="600" />
+<img src="https://unsplash.com" alt="MoonJack" width="600" />
 
 # MoonJack
 **Hijack the runtime. Deny the reverse-engineer. MoonJack.**
