@@ -1,8 +1,14 @@
 <div align="center">
 
-<img src="https://unsplash.com" alt="MoonJack" width="600" />
+```text
+ __  __                   _            _    
 
-# MoonJack
+|  \/  | ___   ___  _ __ | | __ _  ___| | __
+| |\/| |/ _ \ / _ \| '_ \| |/ _` |/ __| |/ /
+| |  | | (_) | (_) | | | | | (_| | (__|   < 
+|_|  |_|\___/ \___/|_| |_|_|\__,_|\___|_|\_\
+```
+
 **Hijack the runtime. Deny the reverse-engineer. MoonJack.**
 
 `Lua 5.1` | `Luau Supported` | `Closed Source` | [Join Euphoria Discord](https://discord.gg)  
